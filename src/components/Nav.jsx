@@ -51,12 +51,6 @@ export default function Nav() {
             </Link>
             </nav>
 
-            <Link
-              href="/contacto"
-              className="rounded-full border border-sky-300 px-4 py-2 text-sm uppercase tracking-[0.2em] hover:border-blue-600"
-            >
-              Reserva
-            </Link>
             <a
               href="https://estudios.idhyoga.com"
               className="rounded-full border border-sky-300 px-4 py-2 text-sm uppercase tracking-[0.2em] hover:border-blue-600"
@@ -100,13 +94,6 @@ export default function Nav() {
             </Link>
             <Link href="/contacto" onClick={() => setOpen(false)}>
               Contacto
-            </Link>
-            <Link
-              href="/contacto"
-              onClick={() => setOpen(false)}
-              className="rounded-full border border-sky-300 px-4 py-2 text-center"
-            >
-              Reserva
             </Link>
             <a
               href="https://estudios.idhyoga.com"
