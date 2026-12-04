@@ -57,6 +57,12 @@ export default function Nav() {
             >
               Reserva
             </Link>
+            <a
+              href="https://estudios.idhyoga.com"
+              className="rounded-full border border-sky-300 px-4 py-2 text-sm uppercase tracking-[0.2em] hover:border-blue-600"
+            >
+              Aula Virtual
+            </a>
           </div>
 
           <div className="xl:hidden">
@@ -102,6 +108,13 @@ export default function Nav() {
             >
               Reserva
             </Link>
+            <a
+              href="https://estudios.idhyoga.com"
+              onClick={() => setOpen(false)}
+              className="rounded-full border border-sky-300 px-4 py-2 text-center"
+            >
+              Aula Virtual
+            </a>
           </div>
         </div>
       )}
